@@ -1,0 +1,23 @@
+#A31D1D
+#E5D0AC
+#6D2323
+#3C0E0E
+#6DCB89
+
+
+0xA31D1D
+0xE5D0AC
+0x6D2323
+0x3C0E0E
+0x6DCB89
+
+
+
+
+
+  static const Color red = Color(0xFFA31D1D); // #A31D1D
+  static const Color beige = Color(0xFFE5D0AC); // #E5D0AC
+  static const Color maroon = Color(0xFF6D2323); // #6D2323
+  static const Color darkMaroon = Color(0xFF3C0E0E); // #3C0E0E
+  static const Color green = Color(0xFF6DCB89); // #6DCB89
+

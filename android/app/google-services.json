@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "722596243693",
+    "project_id": "cce106-le2",
+    "storage_bucket": "cce106-le2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:722596243693:android:7c02d1b99481e15480c4e4",
+        "android_client_info": {
+          "package_name": "com.example.labexam2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5DJjE6UZyhhFh7xGObpifJb1B8Vq7Os4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
